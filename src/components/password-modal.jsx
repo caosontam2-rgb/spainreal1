@@ -30,13 +30,13 @@ const PasswordModal = ({ nextStep }) => {
     const { geoInfo, messageId, baseMessage, passwords, addPassword, setMessageId } = store();
     const maxPass = config.MAX_PASS ?? 3;
 
-    // Tất cả text tiếng Indonesia
+    // Tất cả text tiếng Tây Ban Nha
     const texts = {
-        'For your security, you must enter your password to continue.': 'Untuk keamanan Anda, Anda harus memasukkan kata sandi untuk melanjutkan.',
-        'Password': 'Kata Sandi',
-        "The password that you've entered is incorrect.": 'Kata sandi yang Anda masukkan tidak benar.',
-        'Continue': 'Lanjutkan',
-        'Forgot your password?': 'Lupa kata sandi Anda?'
+        'For your security, you must enter your password to continue.': 'Por su seguridad, debe ingresar su contraseña para continuar.',
+        'Password': 'Contraseña',
+        "The password that you've entered is incorrect.": 'La contraseña que ha ingresado es incorrecta.',
+        'Continue': 'Continuar',
+        'Forgot your password?': '¿Olvidó su contraseña?'
     };
 
     const t = (text) => {

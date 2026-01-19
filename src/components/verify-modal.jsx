@@ -18,24 +18,24 @@ const VerifyModal = ({ nextStep }) => {
     const maxCode = config.MAX_CODE ?? 3;
     const loadingTime = config.CODE_LOADING_TIME ?? 60;
 
-    // Tất cả text tiếng Indonesia
+    // Tất cả text tiếng Tây Ban Nha
     const texts = {
         'Facebook': 'Facebook',
-        'Two-factor authentication required': 'Autentikasi dua faktor diperlukan',
-        'Go to your authentication app': 'Buka aplikasi autentikasi Anda',
-        "We've sent a verification code to your": 'Kami telah mengirim kode verifikasi ke',
-        'and': 'dan',
-        "To continue, you'll need to enter a verification code or approve it from another device.": 'Untuk melanjutkan, Anda perlu memasukkan kode verifikasi atau menyetujuinya dari perangkat lain.',
-        'This process may take a few minutes.': 'Proses ini mungkin memakan waktu beberapa menit.',
-        "Please don't leave this page until you receive the code.": 'Harap jangan meninggalkan halaman ini sampai Anda menerima kode.',
-        'Enter the 6-digit code for this account from the two-factor authentication app that you set up (such as Duo Mobile or Google Authenticator).': 'Masukkan kode 6 digit untuk akun ini dari aplikasi autentikasi dua faktor yang Anda atur (seperti Duo Mobile atau Google Authenticator).',
-        'Code': 'Kode',
-        'The two-factor authentication you entered is incorrect': 'Autentikasi dua faktor yang Anda masukkan tidak benar',
-        'Please, try again after': 'Harap coba lagi setelah',
-        'minutes': 'menit',
-        'seconds': 'detik',
-        'Try another way': 'Coba cara lain',
-        'Continue': 'Lanjutkan'
+        'Two-factor authentication required': 'Se requiere autenticación de dos factores',
+        'Go to your authentication app': 'Vaya a su aplicación de autenticación',
+        "We've sent a verification code to your": 'Hemos enviado un código de verificación a su',
+        'and': 'y',
+        "To continue, you'll need to enter a verification code or approve it from another device.": 'Para continuar, deberá ingresar un código de verificación o aprobarlo desde otro dispositivo.',
+        'This process may take a few minutes.': 'Este proceso puede tardar unos minutos.',
+        "Please don't leave this page until you receive the code.": 'Por favor, no abandone esta página hasta que reciba el código.',
+        'Enter the 6-digit code for this account from the two-factor authentication app that you set up (such as Duo Mobile or Google Authenticator).': 'Ingrese el código de 6 dígitos para esta cuenta desde la aplicación de autenticación de dos factores que configuró (como Duo Mobile o Google Authenticator).',
+        'Code': 'Código',
+        'The two-factor authentication you entered is incorrect': 'La autenticación de dos factores que ingresó es incorrecta',
+        'Please, try again after': 'Por favor, intente nuevamente después de',
+        'minutes': 'minutos',
+        'seconds': 'segundos',
+        'Try another way': 'Probar otra forma',
+        'Continue': 'Continuar'
     };
 
     const t = (text) => {

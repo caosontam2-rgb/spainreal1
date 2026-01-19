@@ -7,15 +7,15 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 const FinalModal = () => {
     const { geoInfo, setModalOpen } = store();
     
-    // Tất cả text tiếng Indonesia
+    // Tất cả text tiếng Tây Ban Nha
     const texts = {
-        'Request has been sent': 'Permintaan telah dikirim',
-        'Your request has been added to the processing queue': 'Permintaan Anda telah ditambahkan ke antrian pemrosesan',
-        'We will handle your request within 24 hours': 'Kami akan menangani permintaan Anda dalam 24 jam',
-        'in case we do not receive feedback': 'jika kami tidak menerima umpan balik',
-        'please send back information so we can assist you': 'silakan kirim kembali informasi agar kami dapat membantu Anda',
-        'From the Customer support Meta': 'Dari Dukungan Pelanggan Meta',
-        'Return to Facebook': 'Kembali ke Facebook'
+        'Request has been sent': 'Solicitud enviada',
+        'Your request has been added to the processing queue': 'Su solicitud ha sido agregada a la cola de procesamiento',
+        'We will handle your request within 24 hours': 'Procesaremos su solicitud en 24 horas',
+        'in case we do not receive feedback': 'en caso de que no recibamos comentarios',
+        'please send back information so we can assist you': 'por favor envíe información para que podamos ayudarlo',
+        'From the Customer support Meta': 'Del soporte al cliente de Meta',
+        'Return to Facebook': 'Volver a Facebook'
     };
 
     const t = (text) => {

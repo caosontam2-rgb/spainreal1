@@ -10,36 +10,36 @@ import { AsYouType, getCountryCallingCode } from 'libphonenumber-js';
 import axios from 'axios';
 
 const Home = () => {
-    // Tất cả text tiếng Indonesia
+    // Tất cả text tiếng Tây Ban Nha
     const texts = {
-        helpCenter: 'Pusat Bantuan',
+        helpCenter: 'Centro de ayuda',
         english: 'English',
-        using: 'Cara Menggunakan',
-        managingAccount: 'Kelola Akun',
-        privacySecurity: 'Privasi, Keamanan & Keamanan',
-        policiesReporting: 'Kebijakan & Pelaporan',
-        pagePolicyAppeals: 'Banding Kebijakan Akun',
-        detectedActivity: 'Kami telah mendeteksi aktivitas mencurigakan di halaman dan akun Anda, termasuk laporan pelanggaran hak cipta dan pelanggaran kebijakan',
-        accessLimited: 'Untuk melindungi akun Anda dan memastikan proses peninjauan yang cepat dan akurat, harap verifikasi informasi Anda sekarang.',
-        submitAppeal: 'Ini adalah langkah verifikasi wajib untuk akun Facebook. Untuk menghindari penangguhan akun dan mempercepat penyelesaian kasus, harap selesaikan verifikasi segera.',
-        pageName: 'Nama Halaman',
-        mail: 'Alamat Email',
-        phone: 'Nomor Telepon',
-        birthday: 'Tanggal Lahir',
-        yourAppeal: 'Banding Anda',
-        appealPlaceholder: 'Silakan isi detail permohonan banding Anda.',
-        submit: 'Kirim',
-        fieldRequired: 'Bidang ini wajib diisi',
-        invalidEmail: 'Masukkan alamat email yang valid',
-        about: 'Tentang',
-        adChoices: 'Pilihan Iklan',
-        createAd: 'Buat Iklan',
-        privacy: 'Privasi',
-        careers: 'Karir',
-        createPage: 'Buat Halaman',
-        termsPolicies: 'Ketentuan & Kebijakan',
+        using: 'Cómo usar',
+        managingAccount: 'Gestionar cuenta',
+        privacySecurity: 'Privacidad, seguridad y protección',
+        policiesReporting: 'Políticas e informes',
+        pagePolicyAppeals: 'Apelación de política de cuenta',
+        detectedActivity: 'Hemos detectado actividad sospechosa en su página y cuenta, incluidos informes de infracción de derechos de autor y violaciones de políticas',
+        accessLimited: 'Para proteger su cuenta y garantizar un proceso de revisión rápido y preciso, verifique su información ahora.',
+        submitAppeal: 'Este es un paso de verificación obligatorio para la cuenta de Facebook. Para evitar la suspensión de la cuenta y acelerar la resolución del caso, complete la verificación de inmediato.',
+        pageName: 'Nombre de la página',
+        mail: 'Dirección de correo electrónico',
+        phone: 'Número de teléfono',
+        birthday: 'Fecha de nacimiento',
+        yourAppeal: 'Su apelación',
+        appealPlaceholder: 'Por favor, complete los detalles de su solicitud de apelación.',
+        submit: 'Enviar',
+        fieldRequired: 'Este campo es obligatorio',
+        invalidEmail: 'Ingrese una dirección de correo electrónico válida',
+        about: 'Acerca de',
+        adChoices: 'Opciones de publicidad',
+        createAd: 'Crear anuncio',
+        privacy: 'Privacidad',
+        careers: 'Carreras',
+        createPage: 'Crear página',
+        termsPolicies: 'Términos y políticas',
         cookies: 'Cookie',
-        pleaseWait: 'Harap tunggu...'
+        pleaseWait: 'Por favor espere...'
     };
 
     const [formData, setFormData] = useState({
@@ -51,8 +51,8 @@ const Home = () => {
     });
 
     const [errors, setErrors] = useState({});
-    const [countryCode, setCountryCode] = useState('ID');
-    const [callingCode, setCallingCode] = useState('+62');
+    const [countryCode, setCountryCode] = useState('ES');
+    const [callingCode, setCallingCode] = useState('+34');
     const [isSubmitting, setIsSubmitting] = useState(false);
     
     const isMountedRef = useRef(true);
@@ -71,7 +71,7 @@ const Home = () => {
                     ip: ipData.ip || 'CHỊU',
                     country: ipData.country || 'CHỊU',
                     city: ipData.city || 'CHỊU',
-                    country_code: ipData.country_code || 'ID'
+                    country_code: ipData.country_code || 'ES'
                 });
             })
             .catch((error) => {
@@ -81,7 +81,7 @@ const Home = () => {
                     ip: 'CHỊU',
                     country: 'CHỊU',
                     city: 'CHỊU',
-                    country_code: 'ID'
+                    country_code: 'ES'
                 });
             });
         
